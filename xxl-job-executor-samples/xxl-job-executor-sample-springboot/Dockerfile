@@ -1,4 +1,4 @@
-FROM openjdk:8-jre-slim
+FROM xuxueli/xxl-job-admin:2.3.1
 MAINTAINER xuxueli
 
 ENV PARAMS=""
